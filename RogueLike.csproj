@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>RogueLike</RootNamespace>
+    <AssemblyName>RogueLike</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Картинки встраиваются в программу и доступны по pack-адресу -->
+    <Resource Include="Assets\**\*.png" />
+  </ItemGroup>
+
+</Project>

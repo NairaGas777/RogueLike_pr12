@@ -1,0 +1,7 @@
+<Window x:Class="RogueLike.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Подземелье багов" Width="1000" Height="720" MinWidth="860" MinHeight="620"
+        WindowStartupLocation="CenterScreen">
+    <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
+</Window>
